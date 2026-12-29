@@ -2,7 +2,7 @@
 
 Edit your party's attributes and skills, adjust movement speeds, manage copper, and use combat and exploration cheats from an in-game menu. Press **Ctrl+F8** or **Numpad 0** to open it.
 
-**[Download Bag of Tricks 3.0.0 for BepInEx 5](https://github.com/ramonomar/Tyranny-Bag-of-Tricks/releases/download/v3.0.0/BagOfTricks-3.0.0-BepInEx5.zip)** · [Release notes](https://github.com/ramonomar/Tyranny-Bag-of-Tricks/releases/tag/v3.0.0) · [Report an issue](https://github.com/ramonomar/Tyranny-Bag-of-Tricks/issues)
+**[Download Bag of Tricks 3.0.0 for BepInEx 5](https://github.com/ramonomar/Tyranny-Bag-of-Tricks/releases/download/v3.0.0/BagOfTricks-3.0.0-BepInEx5.zip)** · [Release notes](https://github.com/ramonomar/Tyranny-Bag-of-Tricks/releases/tag/v3.0.0)
 
 This unofficial community port continues the work of [ThatsItSirYoureLeaving](https://www.nexusmods.com/profile/ThatsItSirYoureLeaving) ([nikbola on GitHub](https://github.com/nikbola)), who created the [original Bag of Tricks](https://www.nexusmods.com/tyranny/mods/38) and started the BepInEx port. It is published with the original author's permission.
 
@@ -91,14 +91,10 @@ The verifier checks plugin discovery, assembly references, the Unity text editor
 
 Offline checks cannot verify rendering in Unity, changes during real gameplay, runtime patching, or compatibility with other loaded plugins.
 
-## Credits and license
+## Credits
 
 [ThatsItSirYoureLeaving](https://www.nexusmods.com/profile/ThatsItSirYoureLeaving) ([nikbola](https://github.com/nikbola)) created Bag of Tricks for Tyranny and wrote both upstream projects.
 
 - [Original mod on Nexus Mods](https://www.nexusmods.com/tyranny/mods/38)
 - [Unity Mod Manager source](https://github.com/nikbola/Bag-of-Tricks)
 - [Original BepInEx source](https://github.com/nikbola/BagOfTricks)
-
-[ramonomar](https://github.com/ramonomar) maintains this community port. It extends the character editor with magic skills, direct numerical input, and keyboard navigation.
-
-Distributed under the [MIT License](LICENSE). See the [third-party notices](Third-Party%20Notices.md) for attribution and dependency details.
