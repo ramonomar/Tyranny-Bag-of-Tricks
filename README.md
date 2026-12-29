@@ -15,6 +15,14 @@ You need **Tyranny on 64-bit Windows** and **BepInEx 5 for Unity Mono**. The plu
 
 1. Close Tyranny and open the folder containing `Tyranny.exe`.
 2. If BepInEx is missing, extract `BepInEx_win_x64_5.4.23.6.zip` from the [BepInEx 5 release](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.6) into that folder. Check that `BepInEx\core\BepInEx.dll` exists.
+
+> [!IMPORTANT]
+> **Tyranny won't start with `Type = Application`.**
+>
+> Look for `BepInEx\config\BepInEx.cfg` in the game folder. If the file is missing, try launching Tyranny once with BepInEx installed to generate it.
+>
+> With Tyranny closed, open the file. Under `[Preloader.Entrypoint]`, change `Type = Application` to `Type = MonoBehaviour` and save the file.
+
 3. Extract [`BagOfTricks-3.0.0-BepInEx5.zip`](https://github.com/ramonomar/Tyranny-Bag-of-Tricks/releases/download/v3.0.0/BagOfTricks-3.0.0-BepInEx5.zip) into the same folder. The plugin should be at `BepInEx\plugins\BagOfTricks\BagOfTricks.dll`. Keep only one copy of Bag of Tricks active.
 4. Launch the game and press **Ctrl+F8**. If the menu does not appear, check `BepInEx\LogOutput.log` for `Bag of Tricks 3.0.0` and any errors that follow.
 
