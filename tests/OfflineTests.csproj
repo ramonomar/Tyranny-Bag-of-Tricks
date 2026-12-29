@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net35</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <TyrannyDir Condition="'$(TyrannyDir)' == ''">$(MSBuildProjectDirectory)\..\..\..\..\SteamLibrary\steamapps\common\Tyranny</TyrannyDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+    <Reference Include="BepInEx" HintPath="$(TyrannyDir)\BepInEx\core\BepInEx.dll" Private="false" />
+    <Reference Include="UnityEngine" HintPath="$(TyrannyDir)\Data\Managed\UnityEngine.dll" Private="false" />
+    <Compile Include="..\src\Core\*.cs" Exclude="..\src\Core\Telemetry.cs" />
+    <Compile Include="..\src\Debugging\*.cs;..\src\Keybinds\*.cs;..\src\Storage\*.cs;..\src\Meta\*.cs" />
+    <Compile Include="..\src\UI\*.cs" Exclude="..\src\UI\Styles.cs" />
+  </ItemGroup>
+</Project>
